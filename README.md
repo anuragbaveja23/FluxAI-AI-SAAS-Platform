@@ -1,4 +1,4 @@
-# 🚀 QuickAI (PERN) — AI SaaS Platform  
+#  QuickAI (PERN) — AI SaaS Platform  
 
 **QuickAI** is an all-in-one AI content and image workspace built with the **PERN stack (PostgreSQL, Express, React, Node.js)**. It centralizes text/image generation, background/object removal, and resume review with secure, plan-based access.  
 
@@ -78,3 +78,5 @@ All features are powered by **JWT-protected APIs**, with **free vs premium gatin
 - **Least exposure:** No secrets in client; server reads env vars only.  
 
 ---
+
+Made by @anuragbaveja
